@@ -1,0 +1,6 @@
+4 Aralık: Python programlama atölyesi
+8 Aralık: Siber güvenlik farkındalık çalışması
+12 Aralık: Web tasarımı ve HTML eğitimi
+19 Aralık: Git ve GitHub uygulamalı eğitimi
+20 Aralık: Bilişim Kulübü dönem sonu toplantısı
+22 Aralık: Bilişim Kulübü yeni yıl etkinliği
