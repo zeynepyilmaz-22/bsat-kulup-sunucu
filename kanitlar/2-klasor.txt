@@ -1,5 +1,5 @@
-Kullanici ve grup bilgisi:
-zeyil : zeyil adm cdrom sudo dip plugdev users kulup
+Grup bilgisi:
+kulup:x:1001:zeyil
 
 Klasor sahiplik ve izin bilgisi:
-drwxrwxr-x 2 zeyil kulup 4096 Dec  1 14:13 /srv/kulup
+drwxrwxr-x 2 zeyil kulup 4096 Dec  1 15:25 /srv/kulup
