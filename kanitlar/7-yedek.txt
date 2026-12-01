@@ -1,0 +1,8 @@
+1. Yedek klasoru:
+total 8.0K
+-rw-r--r-- 1 zeyil zeyil 515 Dec  1 23:59 kulup-2026-12-01.tar.gz
+-rw-r--r-- 1 zeyil zeyil 513 Dec  2 00:03 kulup-2026-12-02.tar.gz
+
+2. Arsiv icerigi:
+srv/kulup/
+srv/kulup/index.html
