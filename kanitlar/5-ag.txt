@@ -1,0 +1,15 @@
+1. Dinlenen TCP portu:
+LISTEN 0      511           0.0.0.0:8022      0.0.0.0:*   
+LISTEN 0      511              [::]:8022         [::]:*   
+
+2. HTTP yanit basliklari:
+HTTP/1.1 200 OK
+Server: nginx/1.28.3 (Ubuntu)
+Date: Tue, 01 Dec 2026 20:36:42 GMT
+Content-Type: text/html
+Content-Length: 554
+Last-Modified: Tue, 01 Dec 2026 20:35:01 GMT
+Connection: keep-alive
+ETag: "6b0f2f75-22a"
+Accept-Ranges: bytes
+
